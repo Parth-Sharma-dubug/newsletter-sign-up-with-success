@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+.success-container{
+    background-color: aliceblue;
+    padding: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+    text-align: center;
+}
+#success-heading{
+    color: rgb(198, 95, 95);
+    margin: 10px;
+    letter-spacing: 3px;
+}
+#success-para{
+    margin: 5px;
+    color: rgb(212, 190, 171);
+}
+i{
+    color: red;
+    text-decoration: underline;
+    font-weight: 900;
+}
+.success-btn{
+    height: 30px;
+    margin-top: 10px;
+    color: rgb(138, 107, 107);
+    width: 200px;
+    font-size: 20px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.success-btn:active{
+    color: rgb(202, 48, 48);
+}
